@@ -21,6 +21,7 @@ User Experience Design for Rural Drinking Water Committee Management.
   - [4.3 Meter Readings](#43-meter-readings)
   - [4.4 Billing and Collections](#44-billing-and-collections)
   - [4.5 Issues and Reports](#45-issues-and-reports)
+- [5. AI Usage Log](#5-ai-usage-log)
 
 ## 1. Introduction
 
@@ -189,3 +190,9 @@ These low-fidelity wireframes focus on layout distribution, information architec
 - Displays event management indicators (total issues, pending review, tampered/damaged meters, and resolved/penalized cases).
 - Includes a filtering system by event type (*Manipulado, Averiado, Consumo Anómalo, Inaccesible*) and case status (*Pendiente, En revisión, Resuelto*).
 - Lists logged issues with their unique report ID (`INC-XXX`), registration date, sector, and action buttons ("Ver detalle") to enable resolution or sanction workflows.
+
+# 5. AI Usage Log
+
+In accordance with Milestone 1 guidelines, all core UX research, problem framing, personas, value propositions, customer jouney map, benchmarking, navigation flows and wireframes were researched, designed and produced manually by the team.
+
+For a complete breakdown of the tools, prompts and human decision trace, see the [AI Usage Log](docs/AI_Usage_Log.md)
