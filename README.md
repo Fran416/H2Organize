@@ -191,7 +191,22 @@ These low-fidelity wireframes focus on layout distribution, information architec
 - Includes a filtering system by event type (*Manipulado, Averiado, Consumo Anómalo, Inaccesible*) and case status (*Pendiente, En revisión, Resuelto*).
 - Lists logged issues with their unique report ID (`INC-XXX`), registration date, sector, and action buttons ("Ver detalle") to enable resolution or sanction workflows.
 
-# 5. AI Usage Log
+# 5. Surface
+
+### 5.1 Hi-Fi Prototype
+
+Below is a selection of high-fidelity screens showcasing the core workflows of **H2Organizer**, covering the administrative dashboard, the mobile meter-reading interface, and the member portal.
+
+![H2Organizer - Main Dashboard](<docs/images/hi-fi/D02_Panel_principal_(Inicio).png>)
+![H2Organizer - Member Directory](docs/images/hi-fi/D03_Directorio_de_socios_Lista.png)
+![H2Organizer - Operator Main Menu](<docs/images/hi-fi/M03_Menú_principal_(operador).png>)
+![H2Organizer - Mobile Meter Readings](docs/images/hi-fi/M04_Ingreso_de_lecturas_Móvil.png)
+![H2Organizer - Member Monthly Summary](docs/images/hi-fi/S01_Mi_Agua_Potable_Resumen_mensual.png)
+![H2Organizer - Member Bill Payment](docs/images/hi-fi/S02_Mi_Agua_Potable_Pagar_mi_cuenta.png)
+
+You can explore the complete interactive prototype in our [Figma Hi-Fi Project](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&t=WHndQbNNP1zDi6wL-1).
+
+# 6. AI Usage Log
 
 In accordance with Milestone 1 guidelines, all core UX research, problem framing, personas, value propositions, customer jouney map, benchmarking, navigation flows and wireframes were researched, designed and produced manually by the team.
 
