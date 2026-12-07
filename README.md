@@ -197,7 +197,7 @@ These low-fidelity wireframes focus on layout distribution, information architec
 
 ### 5.1 Hi-Fi Prototype
 
-Below is a selection of high-fidelity screens showcasing the core workflows of **H2Organizer**, covering the administrative dashboard, the mobile meter-reading interface, and the member portal.
+Below is a selection of high-fidelity screens showcasing the core workflows of **H2Organize**, covering the administrative dashboard, the mobile meter-reading interface, and the member portal.
 
 ![H2Organize - Main Dashboard](<docs/images/hi-fi/D02_Panel_principal_(Inicio).png>)
 ![H2Organize - Member Directory](docs/images/hi-fi/D03_Directorio_de_socios_Lista.png)
@@ -206,7 +206,7 @@ Below is a selection of high-fidelity screens showcasing the core workflows of *
 ![H2Organize - Member Monthly Summary](docs/images/hi-fi/S01_Mi_Agua_Potable_Resumen_mensual.png)
 ![H2Organize - Member Bill Payment](docs/images/hi-fi/S02_Mi_Agua_Potable_Pagar_mi_cuenta.png)
 
-You can explore the complete interactive prototype in our [Figma Hi-Fi Project](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&t=WHndQbNNP1zDi6wL-1), or download the full static screen exports in PDF format:
+The complete interactive prototype can be explored in our [Figma Hi-Fi Project](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&t=WHndQbNNP1zDi6wL-1), or download the full static screen exports in PDF format:
 
 *   [Hi-Fi Prototype — Desktop Version (PDF)](docs/Hi-Fi_desktop.pdf)
 *   [Hi-Fi Prototype — Mobile Version (PDF)](docs/Hi-Fi_movil.pdf)
