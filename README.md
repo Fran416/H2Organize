@@ -21,7 +21,9 @@ User Experience Design for Rural Drinking Water Committee Management.
   - [4.3 Meter Readings](#43-meter-readings)
   - [4.4 Billing and Collections](#44-billing-and-collections)
   - [4.5 Issues and Reports](#45-issues-and-reports)
-- [5. AI Usage Log](#5-ai-usage-log)
+- [5. Surface](#5-surface)
+  - [5.1 Hi-fi](#51-hi-fi-prototype) 
+- [6. AI Usage Log](#6-ai-usage-log)
 
 ## 1. Introduction
 
@@ -190,6 +192,8 @@ These low-fidelity wireframes focus on layout distribution, information architec
 - Displays event management indicators (total issues, pending review, tampered/damaged meters, and resolved/penalized cases).
 - Includes a filtering system by event type (*Manipulado, Averiado, Consumo Anómalo, Inaccesible*) and case status (*Pendiente, En revisión, Resuelto*).
 - Lists logged issues with their unique report ID (`INC-XXX`), registration date, sector, and action buttons ("Ver detalle") to enable resolution or sanction workflows.
+
+# 5. Surface
 
 ### 5.1 Hi-Fi Prototype
 
