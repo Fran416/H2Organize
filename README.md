@@ -23,7 +23,11 @@ User Experience Design for Rural Drinking Water Committee Management.
   - [4.5 Issues and Reports](#45-issues-and-reports)
 - [5. Surface](#5-surface)
   - [5.1 Hi-fi](#51-hi-fi-prototype) 
-- [6. AI Usage Log](#6-ai-usage-log)
+- [6. AI Integration](#6-ai-integration)
+  - [6.1. Radar](#61-radar)
+  - [6.2. Human-AI Interaction](#62-human-ai-interaction)
+  - [6.3. Design Revisions](#63-design-revisions)
+- [7. AI Usage Log](#7-ai-usage-log)
 
 ## 1. Introduction
 
@@ -211,7 +215,55 @@ The complete interactive prototype can be explored in our [Figma Hi-Fi Project](
 *   [Hi-Fi Prototype — Desktop Version (PDF)](docs/Hi-Fi_desktop.pdf)
 *   [Hi-Fi Prototype — Mobile Version (PDF)](docs/Hi-Fi_movil.pdf)
 
-# 6. AI Usage Log
+# 6. AI Integration
+
+### 6.1. Radar
+
+Radar is an AI-powered assistant integrated into the administrative dashboard of H2Organize. It analyzes APR records to generate financial and operational recommendations at the request of administrative users.
+
+Its design addresses Juan's need to simplify administrative tasks, reduce the time spent reviewing records and support informed decision-making.
+
+**Functional Description:**
+
+- **Financial Overview:** Monthly revenue analysis and projections.
+- **Payment Analysis:** Identification of payment trends and outstanding balances.
+- **Debt Collection Strategy:** Recommendations for recovering overdue payments.
+- **Abnormal Meter Reading Detection:** Identification of unusual consumption patterns.
+- **Operational Diagnosis:** Analysis of reported incidents and recurring infrastructure failures.
+
+### 6.2. Human-AI Interaction
+
+Radar was evaluated using the 18 Human-AI Interaction Guidelines proposed by Amershi et al. (2019).
+
+The evaluation focused on transparency, reliability, error management and user control. Following the initial audit, the interfaces were revised and evaluated again.
+
+| Judgment | Initial evaluation | Re-evaluation |
+|---|:---:|:---:|
+| Complies | 5 | 11 |
+| Partially complies | 2 | 1 |
+| Does not comply | 7 | 2 |
+| Not applicable | 4 | 4 |
+
+The complete evaluation and supporting interface evidence are available in the [Radar HAI Self-Audit](docs/Radar-HAI-Self-Audit.md).
+
+### 6.3. Design Revisions
+
+Based on the audit results, the following improvements were introduced:
+
+- Clarification of AI-generated results, their limitations and the criteria behind recommendations.
+- Error reporting and analysis correction mechanisms.
+- Feedback submission for individual recommendations.
+- An alternative screen for situations where insufficient information prevents a reliable analysis.
+- Consistent criteria for debt collection recommendations.
+
+These revisions improve transparency and user control while preserving the administrative team's authority over financial and operational decisions.
+
+For reference, both versions of the interfaces are available as screen exports from the Figma prototype:
+
+- [Original Radar interfaces](docs/images/radar-hai-before/)
+- [Revised Radar interfaces](docs/images/radar-hai-final/)
+
+# 7. AI Usage Log
 
 In accordance with Milestone 1 guidelines, all core UX research, problem framing, personas, value propositions, customer jouney map, benchmarking, navigation flows and wireframes were researched, designed and produced manually by the team.
 
