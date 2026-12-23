@@ -223,6 +223,8 @@ Radar is an AI-powered assistant integrated into the administrative dashboard of
 
 Its design addresses Juan's need to simplify administrative tasks, reduce the time spent reviewing records and support informed decision-making.
 
+Radar supports the Service stage of the [Customer Journey Map](#23-customer-journey-map), where administrators manage monthly readings, billing and payments. By identifying patterns across APR records and producing contextual recommendations, it reduces the manual effort required to interpret financial and operational information.
+
 **Functional Description:**
 
 - **Financial Overview:** Monthly revenue analysis and projections.
@@ -244,7 +246,7 @@ The evaluation focused on transparency, reliability, error management and user c
 | Does not comply | 7 | 2 |
 | Not applicable | 4 | 4 |
 
-The complete evaluation and supporting interface evidence are available in the [Radar HAI Self-Audit](docs/Radar-HAI-Self-Audit.md).
+The complete evaluation, error and uncertainty matrix, autonomy contract, evaluation plan and supporting interface evidence are available in the [Radar HAI Self-Audit](docs/Radar-HAI-Self-Audit.md).
 
 ### 6.3. Design Revisions
 

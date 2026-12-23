@@ -14,6 +14,7 @@ All core UX research, problem framing, personas, value propositions, customer jo
 | **Claude** | Claude Opus 5.5 | HiFi UI component exploration and layout iteration based on team wireframes |
 | **Figma AI** | Native (2026) | Hi-Fi interation, interactive prototyping states, and mockdata to interfaces|
 | **Antigravity (Figma MCP)** | Gemini Neon / Claude Opus 5.5 | Hi-Fi UI feedback iterations, interactive prototyping states (variables & overlays), and design system consistency in Figma |
+| **ChatGPT/Codex** | GPT-6.2 | Radar design support, prototype implementation, HAI evaluation and documentation assistance |
 
 ## 3. Assisted Artifacts and Decision Log
 
@@ -49,6 +50,20 @@ In strict compliance with Milestone 1 guidelines, the following artifacts were r
 - **Value Proposition Canvas:** [ValueProposition.pdf](ValueProposition.pdf)
 - **Benchmark:**[Benchmark Images](images/benchmark/), [Benchmark.md](Benchmark.md)
 - **Navigation Flows:** [H2Organize Navigation](images/navigation/H2Organize-navigation-horizontal.png)
+
+## 5. Milestone 2 — Radar
+
+### Assisted artifact: Radar design support, prototyping and HAI evaluation
+
+- **Tools used:** ChatGPT/Codex and Figma integration.
+- **General prompt:** Assist the team in refining the Radar concept, exploring financial and operational analysis examples using simulated APR records, implementing approved interface changes in the existing high-fidelity prototype, and reviewing the interaction against the 18 HAI guidelines.
+- **Accepted:** The team selected an on-demand assistant with five analyses, reviewed the sample recommendations, and approved the interface revisions and audit judgments.
+- **Correction 1 — Feature scope:** The team prioritized requested financial and operational analyses and deferred proactive regulatory and environmental notifications.
+- **Correction 2 — Data and recommendations:** Proposed reports were corrected to use information available in APR records. Expense analysis was excluded because the platform does not record expenses, and recommendations were revised to focus on actionable administrative decisions.
+- **Correction 3 — Human-AI interaction:** The team refined the uncertainty notice, recommendation explanations, error reporting, feedback and regeneration flows based on the audit findings. It also approved the insufficient-information state and the remaining guideline limitations.
+- **Correction 4 — Documentation:** The team reviewed the audit judgments and repository structure. AI assisted with English drafting, Markdown formatting, evidence links and consolidation into the required audit template.
+
+The Figma demonstration uses simulated data and predefined responses. The [Radar HAI Self-Audit](Radar-HAI-Self-Audit.md) documents the interface evaluation, design changes and supporting evidence.
 
 
 

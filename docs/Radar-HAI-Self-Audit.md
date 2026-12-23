@@ -49,15 +49,15 @@ Radar complies with five guidelines (G1, G4, G5, G7, G8), partially complies wit
 
 While Radar provides a clear and accessible interaction with relevant information, its design requires improvements in how it communicates uncertainty, explains recommendations, and allows users to correct results and provide feedback.
 
-## Step 5 — Prioritization
+## Step 5 — Prioritization and error matrix
 
-| Error ID | Guidelines | Potential error | Cost to the user | Priority |
-| --- | --- | --- | --- | ---: |
-| E1 | G2, G6, G10, G11 | Inappropriate debt collection recommendations based on incomplete information. | High — Financial or social harm to APR members. | 1 |
-| E2 | G2, G10 | Inaccurate financial projections presented with excessive certainty. | High — Poor financial planning. | 1 |
-| E3 | G9, G11 | Incorrect identification of meter reading anomalies. | Medium — Unnecessary inspections or missed maintenance needs. | 2 |
-| E4 | G14, G18 | Changes in AI behavior without notification. | Medium — Inconsistent recommendations and unexpected results. | 2 |
-| E5 | G15, G17 | Limited feedback and configuration mechanisms. | Low — Reduced confidence and control over Radar. | 3 |
+| Error ID | Guidelines | Potential error | Cost to the user | Priority | Designed response and screen |
+| --- | --- | --- | --- | ---: | --- |
+| E1 | G2, G6, G10, G11 | Inappropriate debt collection recommendations based on incomplete information. | High — Financial or social harm to APR members. | 1 | Explain the criteria applied to APR records and withhold recommendations if information is insufficient ([P5](images/radar-hai-final/P5-estrategia-de-recaudacion.png), [P8](images/radar-hai-final/P8-informacion-insuficiente.png)). |
+| E2 | G2, G10 | Inaccurate financial projections presented with excessive certainty. | High — Poor financial planning. | 1 | Identify estimates as AI-generated, communicate uncertainty and withhold analysis when the available information is insufficient ([P3](images/radar-hai-final/P3-resumen-financiero.png), [P8](images/radar-hai-final/P8-informacion-insuficiente.png)). |
+| E3 | G9, G11 | Incorrect identification of meter reading anomalies. | Medium — Unnecessary inspections or missed maintenance needs. | 2 | Explain findings and allow users to report errors, correct information and request regeneration ([P6](images/radar-hai-final/P6-deteccion-de-lecturas-anomalas.png), [error dialog](images/radar-hai-final/dialog-reportar-error.png), [correction dialog](images/radar-hai-final/dialog-corregir-analisis.png)). |
+| E4 | G14, G18 | Changes in AI behavior without notification. | Medium — Inconsistent recommendations and unexpected results. | 2 | Deferred because the current design does not include adaptive behavior or AI update notifications. |
+| E5 | G15, G17 | Limited feedback and configuration mechanisms. | Low — Reduced confidence and control over Radar. | 3 | Enable feedback on individual recommendations ([feedback dialog](images/radar-hai-final/dialog-feedback.png)). Dedicated configuration remains outside the current scope. |
 
 The error IDs are used consistently across the audit and error matrix. Priority 1 corresponds to high cost, priority 2 to medium cost, and priority 3 to low cost.
 
@@ -72,3 +72,27 @@ The re-audit evaluates the designed interaction using the current [high-fidelity
 Radar now complies with eleven guidelines (G1, G2, G4, G5, G6, G7, G8, G9, G10, G11, G15), partially complies with one (G17), and does not comply with two (G14, G18). Four guidelines (G3, G12, G13, G16) remain not applicable.
 
 The redesign improves transparency by identifying AI-generated results and explaining the criteria behind recommendations. Users can report inaccurate results, provide feedback, and regenerate the requested analysis with a correction. Radar also provides a specific state for insufficient information. Adaptive behavior, update notifications, and dedicated configuration remain outside the current design scope.
+
+## Autonomy contract
+
+Radar operates as a decision-support assistant. Administrative users retain authority over financial and operational decisions, especially those with significant consequences for APR members.
+
+| Autonomy level | Radar's behavior | Justification |
+| --- | --- | --- |
+| Acts independently | Analyzes available records after a user request. | Analysis alone is reversible and does not alter APR records. |
+| Acts and notifies | Presents findings, recommendations and their limitations. | Administrators can review or dismiss results before taking action. |
+| Requires permission | Regenerates an analysis using a user-provided correction after the user selects Regenerate analysis. | The user confirms the correction and controls when a revised report is generated. |
+| Never acts | Modifies APR records, issues fines, suspends water services or executes financial transactions. | These actions can have significant financial and social consequences and remain under administrative control. |
+
+## AI evaluation plan
+
+Radar's intended interaction can be evaluated through a Wizard of Oz simulation with users who perform APR administrative tasks. The high-fidelity prototype uses simulated records and predefined AI responses, including a corrected analysis and an insufficient-information scenario. Participants will be informed that the AI behavior is simulated.
+
+| Task | Evaluation criteria |
+| --- | --- |
+| Generate and interpret a financial or operational analysis. | Task completion, clarity of the findings and usefulness of recommendations. |
+| Identify the limitations of a recommendation. | Understanding of uncertainty and ability to distinguish an estimate from a recorded figure. |
+| Report an inaccurate result and request a correction. | Successful use of the correction flow and understanding of the revised recommendation. |
+| Respond to an insufficient-information scenario. | Recognition of why an analysis is unavailable and understanding of the next step. |
+
+Task completion and errors will be recorded through observation, followed by a short interview about comprehension, perceived usefulness and control over AI-generated recommendations. This is a proposed evaluation protocol; no participant results have been collected yet.
