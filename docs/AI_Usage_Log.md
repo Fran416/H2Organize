@@ -15,6 +15,7 @@ All core UX research, problem framing, personas, value propositions, customer jo
 | **Figma AI** | Native (2026) | Hi-Fi interation, interactive prototyping states, and mockdata to interfaces|
 | **Antigravity (Figma MCP)** | Gemini Neon / Claude Opus 5.5 | Hi-Fi UI feedback iterations, interactive prototyping states (variables & overlays), and design system consistency in Figma |
 | **ChatGPT/Codex** | GPT-6.2 | Radar design support, prototype implementation, HAI evaluation and documentation assistance |
+| **Deepseek** | V4.1 Flash 1214 | Targeted Hi-Fi UI updates, usability heuristic compliance, and contrast fixes |
 
 ## 3. Assisted Artifacts and Decision Log
 
@@ -42,6 +43,14 @@ All core UX research, problem framing, personas, value propositions, customer jo
 - **Iteration 3 — Meter Reading Flow Refactoring (`M04a`–`M04c`, `M04b2`, `T04`, `T04b`, `T05`):** Split the saturated Mobile `M04` screen into three focused screens (*Select Member* → *Enter Reading* → *Report Anomaly*), while keeping selection and reading side-by-side on Tablet (`T04`) and separating *Report Anomaly* (`T05`). Replaced checkboxes with mutually exclusive interactive radio buttons (*Manipulado* / *Averiado*, removing *Operativo*), removed the bottom offline sync note, eliminated triple member-name repetition via a unified *"Detalles del socio"* card, removed thousands-separator dots from meter readings (`1254`, `1268`, `1120`) to prevent decimal confusion, renamed *"Reportar medidor"* to *"Reportar anomalía"*, added dynamic confirmation banners and an auto-incrementing meter counter (`12 → 13...`), added invalid reading validation screens (`M04b2`/`T04b`), and created interactive confirmation modal overlays (*Confirmar lectura* with summary, *No volver a preguntar* checkbox, *Cancelar* / *Continuar*) for both Mobile and Tablet.
 - **Iteration 4 — Gated 3-Step Operator Registration (`M02a`–`M02c`, `T02a`–`T02d`):** Replaced single-screen registration with a 3-step guided flow using Ant Design `Steps` (*1. Board Invitation Code → 2. Personal Data including WhatsApp phone → 3. Password Creation*) on Mobile and Tablet to prevent unauthorized operator sign-ups, including validation error states for all three steps (`M02a2`/`T02a2`, `M02b2`/`T02b2`, `M02c2`/`T02c2`) and a Tablet completion screen (`T02d`).
 - **Iteration 5 — Operator Main Menu Filtering & Status Badges (`M03`, `T03`):** Relocated the operator name (*Julio · Operador*) to the top-right header, renamed *"Todos los socios"* to *"Lista de socios"*, added a live interactive status filter dropdown (*Todos*, *Pendiente*, *Registrada*, *Anómala* — top-right on Mobile, beside the search bar on Tablet), and added colored `H2O/Estado` badges with icons to each member row.
+
+### Artifact 04: Hi-Fi UI Updates & Usability Heuristic Fixes
+- **Tools Used:** DeepSeek (`V4.1 Flash 1214`).
+- **General Prompt:** Address previously identified usability heuristic and accessibility issues in the Hi-Fi prototype—such as low-contrast payment status badges (`Al día` on green and `Vencido` on salmon with white text) in the member directory—by listing every exact modification and associated view name before editing, with strict instructions to make the minimum necessary changes.
+- **Accepted:** Applied targeted fixes for the known heuristic/accessibility defects and accepted only a few localized, logical color-related suggestions that were visually consistent with the existing design system (`H2O Colores` tokens and Ant Design components).
+- **Correction 1, User-directed diagnosis and strict scope control:** The team had already identified the heuristic problems and decided what needed to be fixed. DeepSeek was strictly guided to stay within those specific tasks and blocked whenever it proposed unsolicited or out-of-scope modifications.
+- **Correction 2, Minimal intervention and visual filtering:** Evaluated every suggested change individually, rejecting unnecessary edits to preserve existing layouts, navigation flows, and cross-device parity, and approving only contained adjustments that improved visual clarity (particularly color contrast for low-vision and bright-sunlight conditions).
+
 
 ## 4. Team Authored Artifacts 
 In strict compliance with Milestone 1 guidelines, the following artifacts were researched, designed and created 100% manually by the team without generative AI assistance (AI was only used afterward to assist with the Markdown syntax formatting and English language, redaction and grammar, in the documentation files):
