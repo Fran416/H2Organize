@@ -23,6 +23,7 @@ User Experience Design for Rural Drinking Water Committee Management.
   - [4.5 Issues and Reports](#45-issues-and-reports)
 - [5. Surface](#5-surface)
   - [5.1 Hi-fi](#51-hi-fi-prototype) 
+  - [5.2 Hi-Fi Evolution and Heuristics](#52-hi-fi-evolution-and-heuristics)
 - [6. AI Integration](#6-ai-integration)
   - [6.1. Radar](#61-radar)
   - [6.2. Human-AI Interaction](#62-human-ai-interaction)
