@@ -210,10 +210,35 @@ Below is a selection of high-fidelity screens showcasing the core workflows of *
 ![H2Organize - Member Monthly Summary](docs/images/hi-fi/S01_Mi_Agua_Potable_Resumen_mensual.png)
 ![H2Organize - Member Bill Payment](docs/images/hi-fi/S02_Mi_Agua_Potable_Pagar_mi_cuenta.png)
 
-The complete interactive prototype can be explored in our [Figma Hi-Fi Project](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&t=WHndQbNNP1zDi6wL-1), or download the full static screen exports in PDF format:
+The complete interactive prototype can be explored in our [Figma Hi-Fi Project](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&p=f&t=Jh0oPIuUe5lUIzW9-0), or download the full static screen exports in PDF format:
 
 *   [Hi-Fi Prototype — Desktop Version (PDF)](docs/Hi-Fi_desktop.pdf)
 *   [Hi-Fi Prototype — Mobile Version (PDF)](docs/Hi-Fi_movil.pdf)
+
+> [!NOTE]
+> GitHub cannot render PDF previews. Please download the files to view their contents.
+
+
+
+### 5.2 Hi-Fi Evolution and Heuristics
+
+Based on the heuristic evaluation conducted by the Loop team, we iterated on our high-fidelity prototypes to improve system status visibility, readability, accessibility, and multi-step workflow clarity across both desktop and mobile views.
+
+* **Legacy Hi-Fi Prototype:** [View Legacy Figma / PDF](https://www.figma.com/design/nf3zl5ab6SgCAwkEDvPCjd/Hi-Fi-v1---Legacy?node-id=0-1&p=f&t=eMZtVmfMEGJJ1kAv-0)
+* **Current Hi-Fi Prototype:** [View Current Figma / PDF](https://www.figma.com/design/tZlwdmhtDT9m3WLjeJsZVi/Hi-Fi?node-id=0-1&p=f&t=Jh0oPIuUe5lUIzW9-0)
+
+#### Key Improvements & Visual Comparison
+
+| Component | Problem | Legacy | Solution | Current |
+|---|---|---|---|---|
+| **D02 · Main Dashboard** | Solid pill-shaped payment status badges (`Al día`, `Vencido`, `Pendiente`) had low contrast (white text on green/salmon) and looked like clickable buttons. Also missing "Radar" and "Ayuda" in the sidebar. | ![Legacy Dashboard](docs/images/hi-fi-evolution/legacy/DashboardLegacy.png) | Redesigned status indicators into flat, light-tinted tags with colored borders, icons, and high-contrast text to improve readability and prevent confusion with interactive actions; added "Radar" and "Ayuda" to the sidebar; sorted the member table alphabetically. | ![Current Dashboard](docs/images/hi-fi-evolution/updated/Dashboard.png) |
+| **M02 · Operator Registration** | Single-screen registration form lacked a clear progression, a consistent back button, and guidance on how alerts and recovery links are delivered. | ![Legacy Registration](docs/images/hi-fi-evolution/legacy/RegistroLegacy.png) | Replaced with a guided 3-step flow (`1. Código` → `2. Datos` → `3. Contraseña`) using a progress indicator, a top-left "Volver" button, and a WhatsApp phone field explaining notification delivery. | ![Current Registration](docs/images/hi-fi-evolution/updated/Registro.png) |
+| **M03 · Operator Main Menu** | Member list lacked visible reading status indicators and quick filtering options, making field scanning slower. | ![Legacy Operator Menu](docs/images/hi-fi-evolution/legacy/OperatorMainMenuLegacy.png) | Added reading status badges (`Pendiente`, `Registrada`, `Anómala`) with icons next to each member, introduced a status filter dropdown (`Todos`), and refined header alignment. | ![Current Operator Menu](docs/images/hi-fi-evolution/updated/OperatorMainMenu.png) |
+| **M03 · Status Filter Options** | Operators had no way to filter their assigned route list by reading status. | *Not available in legacy version* | Added a new dropdown component allowing operators to filter quickly by `Todos`, `Pendiente`, `Registrada`, or `Anómala`. | ![Status Filter Dropdown](docs/images/hi-fi-evolution/updated/Filter.png) |
+
+> [!NOTE]
+> The "Current version" reflects the state of the prototype as of December 23, 2026, and may continue to evolve with future iterations.
+
 
 # 6. AI Integration
 
